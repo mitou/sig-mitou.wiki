@@ -23,3 +23,5 @@
 
 以下からワーキンググループの申請書をダウンロードして頂き、
 必要事項を記入の上、未踏研究会の代表荒川（jarakawa あっとまーく mitou.org）までメールにてご送付下さい。
+
+[ワーキンググループ申請書](https://github.com/mitou/sig-mitou/blob/master/wg-proposal.xlsx?raw=true)
